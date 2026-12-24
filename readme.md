@@ -77,6 +77,8 @@
 </p>
 
 <!-- RECENT_ACTIVITY:START -->
+- ⭐ Starred [`awesome-free-ai-apis`](https://github.com/RitOnchain/awesome-free-ai-apis) `(2026-12-24)`
+- ⭐ Starred [`awesome-design-md`](https://github.com/VoltAgent/awesome-design-md) `(2026-12-24)`
 - 🍴 Forked [`routermod`](https://github.com/techwiz37/routermod) to `hardianto01/routermod` `(2026-12-06)`
 - ⭐ Starred [`routermod`](https://github.com/techwiz37/routermod) `(2026-12-06)`
 <!-- RECENT_ACTIVITY:END -->
